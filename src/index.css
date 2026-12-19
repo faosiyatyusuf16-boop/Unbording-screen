@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+img {
+  object-fit: contain;
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  /* border: 1px solid; */
+  width: 500px;
+  margin: auto;
+}
+
+.image {
+  width: 400px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.desc {
+  width: 400px;
+  height: auto;
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+h2 {
+  font-weight: bold;
+  font-size: 2rem;
+  text-align: left;
+}
+
+p {
+  font-size: 18px;
+  text-align: left;
+}
+
+.btns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: lightgrey;
+}
+
+.button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button {
+  padding-block: 10px;
+  padding-inline: 15px;
+  background-color: green;
+  color: white;
+  font-weight: bold;
+  border: 0;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: grey;
+  cursor: not-allowed;
+}
